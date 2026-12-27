@@ -17,6 +17,8 @@ Features:
 - Built-in grouped settings UI under Options > Mods > Auto-Hide Hotbar > Config (English and German)
 
 This is an unofficial port; the original authors did not make it and do not support it.
+
+Multiplayer: some features may be disallowed by servers or trigger anticheats. Check server rules before using this mod on a multiplayer server.
 """
 authors = ["Lostpold88"]
 owners = ["Lostpold88"]
